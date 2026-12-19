@@ -1,51 +1,51 @@
 {
   "date": "2026-12-19",
-  "fetchedAt": "2026-12-19T17:56:39.781Z",
+  "fetchedAt": "2026-12-19T20:46:38.694Z",
   "live": [
     {
       "fixture": {
-        "id": 1657652,
-        "referee": null,
+        "id": 1552269,
+        "referee": "Erwin Blank",
         "timezone": "UTC",
-        "date": "2026-12-19T02:00:00+00:00",
-        "timestamp": 1797645600,
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
-          "id": 11905,
-          "name": "Estadio BBVA",
-          "city": "Monterrey"
+          "id": 1154,
+          "name": "Stadion Galgenwaard",
+          "city": "Utrecht"
         },
         "status": {
           "long": "First Half",
           "short": "1H",
-          "elapsed": 7,
+          "elapsed": 43,
           "extra": null
         }
       },
       "league": {
-        "id": 673,
-        "name": "Liga MX Femenil",
-        "country": "Mexico",
-        "logo": "https://media.api-sports.io/football/leagues/673.png",
-        "flag": "https://media.api-sports.io/flags/mx.svg",
+        "id": 88,
+        "name": "Eredivisie",
+        "country": "Netherlands",
+        "logo": "https://media.api-sports.io/football/leagues/88.png",
+        "flag": "https://media.api-sports.io/flags/nl.svg",
         "season": 2026,
-        "round": "Apertura - Final",
-        "standings": false
+        "round": "Regular Season - 17",
+        "standings": true
       },
       "teams": {
         "home": {
-          "id": 14879,
-          "name": "Monterrey W",
-          "logo": "https://media.api-sports.io/football/teams/14879.png",
+          "id": 207,
+          "name": "Utrecht",
+          "logo": "https://media.api-sports.io/football/teams/207.png",
           "winner": null
         },
         "away": {
-          "id": 14868,
-          "name": "América W",
-          "logo": "https://media.api-sports.io/football/teams/14868.png",
+          "id": 210,
+          "name": "Heerenveen",
+          "logo": "https://media.api-sports.io/football/teams/210.png",
           "winner": null
         }
       },
@@ -72,6 +72,4063 @@
         }
       },
       "events": []
+    },
+    {
+      "fixture": {
+        "id": 1570070,
+        "referee": "Damaso Arcediano Monescillo",
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 19216,
+          "name": "UD Almería Stadium",
+          "city": "Almeria"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 1
+        }
+      },
+      "league": {
+        "id": 141,
+        "name": "Segunda División",
+        "country": "Spain",
+        "logo": "https://media.api-sports.io/football/leagues/141.png",
+        "flag": "https://media.api-sports.io/flags/es.svg",
+        "season": 2026,
+        "round": "Regular Season - 19",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 723,
+          "name": "Almeria",
+          "logo": "https://media.api-sports.io/football/teams/723.png",
+          "winner": false
+        },
+        "away": {
+          "id": 720,
+          "name": "Valladolid",
+          "logo": "https://media.api-sports.io/football/teams/720.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 3
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 7,
+            "extra": null
+          },
+          "team": {
+            "id": 720,
+            "name": "Valladolid",
+            "logo": "https://media.api-sports.io/football/teams/720.png"
+          },
+          "player": {
+            "id": 440339,
+            "name": "Adrian Arnu"
+          },
+          "assist": {
+            "id": 445025,
+            "name": "Víctor Fernández"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 9,
+            "extra": null
+          },
+          "team": {
+            "id": 720,
+            "name": "Valladolid",
+            "logo": "https://media.api-sports.io/football/teams/720.png"
+          },
+          "player": {
+            "id": 440339,
+            "name": "Adrian Arnu"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 11,
+            "extra": null
+          },
+          "team": {
+            "id": 723,
+            "name": "Almeria",
+            "logo": "https://media.api-sports.io/football/teams/723.png"
+          },
+          "player": {
+            "id": 295771,
+            "name": "Daijiro Chirino"
+          },
+          "assist": {
+            "id": 380261,
+            "name": "Marcos Luna"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 17,
+            "extra": null
+          },
+          "team": {
+            "id": 720,
+            "name": "Valladolid",
+            "logo": "https://media.api-sports.io/football/teams/720.png"
+          },
+          "player": {
+            "id": 440339,
+            "name": "Adrian Arnu"
+          },
+          "assist": {
+            "id": 162028,
+            "name": "Juan Miguel Latasa"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1570495,
+        "referee": "Francisco Jose Hernandez Maeso",
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 19939,
+          "name": "Spotify Camp Nou",
+          "city": "Barcelona"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 42,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 140,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "https://media.api-sports.io/football/leagues/140.png",
+        "flag": "https://media.api-sports.io/flags/es.svg",
+        "season": 2026,
+        "round": "Regular Season - 17",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 529,
+          "name": "Barcelona",
+          "logo": "https://media.api-sports.io/football/teams/529.png",
+          "winner": true
+        },
+        "away": {
+          "id": 548,
+          "name": "Real Sociedad",
+          "logo": "https://media.api-sports.io/football/teams/548.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 1,
+            "extra": null
+          },
+          "team": {
+            "id": 529,
+            "name": "Barcelona",
+            "logo": "https://media.api-sports.io/football/teams/529.png"
+          },
+          "player": {
+            "id": 1496,
+            "name": "Raphael Dias Belloli"
+          },
+          "assist": {
+            "id": 44,
+            "name": "Rodrigo Hernandez Cascante"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 5,
+            "extra": null
+          },
+          "team": {
+            "id": 529,
+            "name": "Barcelona",
+            "logo": "https://media.api-sports.io/football/teams/529.png"
+          },
+          "player": {
+            "id": 1496,
+            "name": "Raphael Dias Belloli"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 37,
+            "extra": null
+          },
+          "team": {
+            "id": 529,
+            "name": "Barcelona",
+            "logo": "https://media.api-sports.io/football/teams/529.png"
+          },
+          "player": {
+            "id": 181701,
+            "name": "Gerard Martín"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Var",
+          "detail": "Card upgrade confirmed",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 38,
+            "extra": null
+          },
+          "team": {
+            "id": 529,
+            "name": "Barcelona",
+            "logo": "https://media.api-sports.io/football/teams/529.png"
+          },
+          "player": {
+            "id": 181701,
+            "name": "Gerard Martín"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Red Card",
+          "comments": "Serious Foul"
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1570880,
+        "referee": "A. Mogio",
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": 1797710400,
+          "second": null
+        },
+        "venue": {
+          "id": 1465,
+          "name": "Anxo Carro",
+          "city": "Lugo"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 435,
+        "name": "Primera División RFEF - Group 1",
+        "country": "Spain",
+        "logo": "https://media.api-sports.io/football/leagues/435.png",
+        "flag": "https://media.api-sports.io/flags/es.svg",
+        "season": 2026,
+        "round": "Group 1 - 17",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 716,
+          "name": "Lugo",
+          "logo": "https://media.api-sports.io/football/teams/716.png",
+          "winner": true
+        },
+        "away": {
+          "id": 5251,
+          "name": "Barakaldo",
+          "logo": "https://media.api-sports.io/football/teams/5251.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 32,
+            "extra": null
+          },
+          "team": {
+            "id": 5251,
+            "name": "Barakaldo",
+            "logo": "https://media.api-sports.io/football/teams/5251.png"
+          },
+          "player": {
+            "id": 183698,
+            "name": "A. Zoilo"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 36,
+            "extra": null
+          },
+          "team": {
+            "id": 716,
+            "name": "Lugo",
+            "logo": "https://media.api-sports.io/football/teams/716.png"
+          },
+          "player": {
+            "id": 182556,
+            "name": "A. Godoy"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 42,
+            "extra": null
+          },
+          "team": {
+            "id": 716,
+            "name": "Lugo",
+            "logo": "https://media.api-sports.io/football/teams/716.png"
+          },
+          "player": {
+            "id": 560914,
+            "name": "Chiqui"
+          },
+          "assist": {
+            "id": 47580,
+            "name": "A. Gallar"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1575573,
+        "referee": "Pedro Miguel Torres Ramalho",
+        "timezone": "UTC",
+        "date": "2026-12-19T20:30:00+00:00",
+        "timestamp": 1797712200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 1275,
+          "name": "Estádio Municipal de Arouca",
+          "city": "Aruca"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 15,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 94,
+        "name": "Primeira Liga",
+        "country": "Portugal",
+        "logo": "https://media.api-sports.io/football/leagues/94.png",
+        "flag": "https://media.api-sports.io/flags/pt.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 240,
+          "name": "Arouca",
+          "logo": "https://media.api-sports.io/football/teams/240.png",
+          "winner": null
+        },
+        "away": {
+          "id": 4716,
+          "name": "Casa Pia",
+          "logo": "https://media.api-sports.io/football/teams/4716.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 4,
+            "extra": null
+          },
+          "team": {
+            "id": 4716,
+            "name": "Casa Pia",
+            "logo": "https://media.api-sports.io/football/teams/4716.png"
+          },
+          "player": {
+            "id": 20834,
+            "name": "Jérémy Livolant"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 5,
+            "extra": null
+          },
+          "team": {
+            "id": 240,
+            "name": "Arouca",
+            "logo": "https://media.api-sports.io/football/teams/240.png"
+          },
+          "player": {
+            "id": 46669,
+            "name": "Iván Barbero"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Var",
+          "detail": "Penalty cancelled",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1580963,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 666,
+          "name": "Groupama Stadium",
+          "city": "Lyon"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 2
+        }
+      },
+      "league": {
+        "id": 64,
+        "name": "Feminine Division 1",
+        "country": "France",
+        "logo": "https://media.api-sports.io/football/leagues/64.png",
+        "flag": "https://media.api-sports.io/flags/fr.svg",
+        "season": 2026,
+        "round": "Regular Season - 12",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 1674,
+          "name": "Lyon W",
+          "logo": "https://media.api-sports.io/football/teams/1674.png",
+          "winner": true
+        },
+        "away": {
+          "id": 1677,
+          "name": "FC Fleury 91 W",
+          "logo": "https://media.api-sports.io/football/teams/1677.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 4,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 12,
+            "extra": null
+          },
+          "team": {
+            "id": 1674,
+            "name": "Lyon W",
+            "logo": "https://media.api-sports.io/football/teams/1674.png"
+          },
+          "player": {
+            "id": 365009,
+            "name": "Melchie Dumornay"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 25,
+            "extra": null
+          },
+          "team": {
+            "id": 1674,
+            "name": "Lyon W",
+            "logo": "https://media.api-sports.io/football/teams/1674.png"
+          },
+          "player": {
+            "id": 87399,
+            "name": "Selma Bacha"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 28,
+            "extra": null
+          },
+          "team": {
+            "id": 1674,
+            "name": "Lyon W",
+            "logo": "https://media.api-sports.io/football/teams/1674.png"
+          },
+          "player": {
+            "id": 440565,
+            "name": "Julie Swierot"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 35,
+            "extra": null
+          },
+          "team": {
+            "id": 1674,
+            "name": "Lyon W",
+            "logo": "https://media.api-sports.io/football/teams/1674.png"
+          },
+          "player": {
+            "id": 87403,
+            "name": "Ada Hegerberg"
+          },
+          "assist": {
+            "id": 440565,
+            "name": "Julie Swierot"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 43,
+            "extra": null
+          },
+          "team": {
+            "id": 1674,
+            "name": "Lyon W",
+            "logo": "https://media.api-sports.io/football/teams/1674.png"
+          },
+          "player": {
+            "id": 534976,
+            "name": "Lily Yohannes"
+          },
+          "assist": {
+            "id": 353132,
+            "name": "Salma Paralluelo"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1610893,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 1268,
+          "name": "Estadio 1. de Maio",
+          "city": "Braga"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 1
+        }
+      },
+      "league": {
+        "id": 948,
+        "name": "1a Divisão - Women",
+        "country": "Portugal",
+        "logo": "https://media.api-sports.io/football/leagues/948.png",
+        "flag": "https://media.api-sports.io/flags/pt.svg",
+        "season": 2026,
+        "round": "Regular Season - 8",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 10905,
+          "name": "Sporting Braga W",
+          "logo": "https://media.api-sports.io/football/teams/10905.png",
+          "winner": true
+        },
+        "away": {
+          "id": 26784,
+          "name": "Vitoria Guimaraes W",
+          "logo": "https://media.api-sports.io/football/teams/26784.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 8,
+            "extra": null
+          },
+          "team": {
+            "id": 26784,
+            "name": "Vitoria Guimaraes W",
+            "logo": "https://media.api-sports.io/football/teams/26784.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 14,
+            "extra": null
+          },
+          "team": {
+            "id": 10905,
+            "name": "Sporting Braga W",
+            "logo": "https://media.api-sports.io/football/teams/10905.png"
+          },
+          "player": {
+            "id": null,
+            "name": "mckenna martinez"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 24,
+            "extra": null
+          },
+          "team": {
+            "id": 10905,
+            "name": "Sporting Braga W",
+            "logo": "https://media.api-sports.io/football/teams/10905.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1653661,
+        "referee": "G. Paradis",
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": 1797710400,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 1
+        }
+      },
+      "league": {
+        "id": 66,
+        "name": "Coupe de France",
+        "country": "France",
+        "logo": "https://media.api-sports.io/football/leagues/66.png",
+        "flag": "https://media.api-sports.io/flags/fr.svg",
+        "season": 2026,
+        "round": "Round of 64",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 9309,
+          "name": "Saint-Pierre Milizac",
+          "logo": "https://media.api-sports.io/football/teams/9309.png",
+          "winner": false
+        },
+        "away": {
+          "id": 85,
+          "name": "Paris Saint Germain",
+          "logo": "https://media.api-sports.io/football/teams/85.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 15,
+            "extra": null
+          },
+          "team": {
+            "id": 85,
+            "name": "Paris Saint Germain",
+            "logo": "https://media.api-sports.io/football/teams/85.png"
+          },
+          "player": {
+            "id": 274300,
+            "name": "M. Akliouche"
+          },
+          "assist": {
+            "id": 491087,
+            "name": "D. Fernandez"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 36,
+            "extra": null
+          },
+          "team": {
+            "id": 85,
+            "name": "Paris Saint Germain",
+            "logo": "https://media.api-sports.io/football/teams/85.png"
+          },
+          "player": {
+            "id": 274300,
+            "name": "M. Akliouche"
+          },
+          "assist": {
+            "id": 491108,
+            "name": "D. Boly"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1654482,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T20:30:00+00:00",
+        "timestamp": 1797712200,
+        "periods": {
+          "first": 1797712200,
+          "second": null
+        },
+        "venue": {
+          "id": 63,
+          "name": "Estadio Abel Satre",
+          "city": "Puerto Madryn"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 14,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 129,
+        "name": "Primera Nacional",
+        "country": "Argentina",
+        "logo": "https://media.api-sports.io/football/leagues/129.png",
+        "flag": "https://media.api-sports.io/flags/ar.svg",
+        "season": 2026,
+        "round": "Final",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 1929,
+          "name": "Deportivo Madryn",
+          "logo": "https://media.api-sports.io/football/teams/1929.png",
+          "winner": true
+        },
+        "away": {
+          "id": 448,
+          "name": "Colon Santa Fe",
+          "logo": "https://media.api-sports.io/football/teams/448.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 1,
+            "extra": null
+          },
+          "team": {
+            "id": 1929,
+            "name": "Deportivo Madryn",
+            "logo": "https://media.api-sports.io/football/teams/1929.png"
+          },
+          "player": {
+            "id": 6561,
+            "name": "N. Solis"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1655911,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T20:00:00+00:00",
+        "timestamp": 1797710400,
+        "periods": {
+          "first": 1797710400,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 33,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 667,
+        "name": "Friendlies Clubs",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/667.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Club Friendlies",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 1207,
+          "name": "ASA",
+          "logo": "https://media.api-sports.io/football/teams/1207.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7818,
+          "name": "Acadêmica Vitória",
+          "logo": "https://media.api-sports.io/football/teams/7818.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "fixture": {
+        "id": 1551927,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:00:00+00:00",
+        "timestamp": 1797706800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 1141,
+          "name": "Yanmar Stadion",
+          "city": "Almere"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 89,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 89,
+        "name": "Eerste Divisie",
+        "country": "Netherlands",
+        "logo": "https://media.api-sports.io/football/leagues/89.png",
+        "flag": "https://media.api-sports.io/flags/nl.svg",
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 419,
+          "name": "Almere City FC",
+          "logo": "https://media.api-sports.io/football/teams/419.png",
+          "winner": false
+        },
+        "away": {
+          "id": 200,
+          "name": "Vitesse",
+          "logo": "https://media.api-sports.io/football/teams/200.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 55,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 138847,
+            "name": "Nathangelo Markelo"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 58,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 302429,
+            "name": "Filipe de Carvalho Ferreira"
+          },
+          "assist": {
+            "id": 548598,
+            "name": "Eduard·Probst"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 61,
+            "extra": null
+          },
+          "team": {
+            "id": 419,
+            "name": "Almere City FC",
+            "logo": "https://media.api-sports.io/football/teams/419.png"
+          },
+          "player": {
+            "id": 323584,
+            "name": "Martin Jean Wasinski"
+          },
+          "assist": {
+            "id": 312841,
+            "name": "E.van de Blaak"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 62,
+            "extra": null
+          },
+          "team": {
+            "id": 419,
+            "name": "Almere City FC",
+            "logo": "https://media.api-sports.io/football/teams/419.png"
+          },
+          "player": {
+            "id": 444792,
+            "name": "Emanuel Poku"
+          },
+          "assist": {
+            "id": 36898,
+            "name": "Mees Hoedemakers"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 62,
+            "extra": null
+          },
+          "team": {
+            "id": 419,
+            "name": "Almere City FC",
+            "logo": "https://media.api-sports.io/football/teams/419.png"
+          },
+          "player": {
+            "id": 314007,
+            "name": "Milan de Haan"
+          },
+          "assist": {
+            "id": 357182,
+            "name": "H. el Dahri"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 63,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 367868,
+            "name": "Chiel Olde Keizer"
+          },
+          "assist": {
+            "id": 480308,
+            "name": "Xiamaro thenu"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 70,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 272317,
+            "name": "Luuk Wouters"
+          },
+          "assist": {
+            "id": 551141,
+            "name": "Hylke van der Mast"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 70,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 302429,
+            "name": "Filipe de Carvalho Ferreira"
+          },
+          "assist": {
+            "id": 127804,
+            "name": "Aymen·Sellouf"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 70,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 138847,
+            "name": "Nathangelo Markelo"
+          },
+          "assist": {
+            "id": 329567,
+            "name": "Ricardo-Felipe Schwarz"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 419,
+            "name": "Almere City FC",
+            "logo": "https://media.api-sports.io/football/teams/419.png"
+          },
+          "player": {
+            "id": 1412,
+            "name": "James Lawrence"
+          },
+          "assist": {
+            "id": 434205,
+            "name": "Olivier de Nijs"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 419,
+            "name": "Almere City FC",
+            "logo": "https://media.api-sports.io/football/teams/419.png"
+          },
+          "player": {
+            "id": 417068,
+            "name": "Tiziano vianello"
+          },
+          "assist": {
+            "id": 38819,
+            "name": "Jamie Jacobs"
+          },
+          "type": "subst",
+          "detail": "Substitution 5",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 75,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 404169,
+            "name": "Pontus Dahbo"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 80,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 404169,
+            "name": "Pontus Dahbo"
+          },
+          "assist": {
+            "id": 471728,
+            "name": "Youssef Ouallil"
+          },
+          "type": "subst",
+          "detail": "Substitution 5",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 84,
+            "extra": null
+          },
+          "team": {
+            "id": 419,
+            "name": "Almere City FC",
+            "logo": "https://media.api-sports.io/football/teams/419.png"
+          },
+          "player": {
+            "id": 357182,
+            "name": "H. el Dahri"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Missed Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 89,
+            "extra": null
+          },
+          "team": {
+            "id": 200,
+            "name": "Vitesse",
+            "logo": "https://media.api-sports.io/football/teams/200.png"
+          },
+          "player": {
+            "id": 125273,
+            "name": "Marco Schikora"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Dissent"
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1559226,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:00:00+00:00",
+        "timestamp": 1797706800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 22555,
+          "name": "The Nest",
+          "city": "Bruges"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 87,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 145,
+        "name": "Challenger Pro League",
+        "country": "Belgium",
+        "logo": "https://media.api-sports.io/football/leagues/145.png",
+        "flag": "https://media.api-sports.io/flags/be.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 14130,
+          "name": "Club Brugge II",
+          "logo": "https://media.api-sports.io/football/teams/14130.png",
+          "winner": false
+        },
+        "away": {
+          "id": 5805,
+          "name": "Francs Borains",
+          "logo": "https://media.api-sports.io/football/teams/5805.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 36,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 392280,
+            "name": "Raymond Asante"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Var",
+          "detail": "Penalty cancelled",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": 1
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 392280,
+            "name": "Raymond Asante"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Dissent"
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": null
+          },
+          "team": {
+            "id": 14130,
+            "name": "Club Brugge II",
+            "logo": "https://media.api-sports.io/football/teams/14130.png"
+          },
+          "player": {
+            "id": 19022,
+            "name": "Denis Odoi"
+          },
+          "assist": {
+            "id": 444154,
+            "name": "Wout Verlinden"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": null
+          },
+          "team": {
+            "id": 14130,
+            "name": "Club Brugge II",
+            "logo": "https://media.api-sports.io/football/teams/14130.png"
+          },
+          "player": {
+            "id": 469903,
+            "name": "Briek Morel"
+          },
+          "assist": {
+            "id": 527632,
+            "name": "Mohamed Galal Elbay"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 49,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 392280,
+            "name": "Raymond Asante"
+          },
+          "assist": {
+            "id": 439817,
+            "name": "Aboubacar Ali"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 60,
+            "extra": null
+          },
+          "team": {
+            "id": 14130,
+            "name": "Club Brugge II",
+            "logo": "https://media.api-sports.io/football/teams/14130.png"
+          },
+          "player": {
+            "id": 551259,
+            "name": "Tian Nai Koren"
+          },
+          "assist": {
+            "id": 491118,
+            "name": "Lucas Delorge Knieper"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 60,
+            "extra": null
+          },
+          "team": {
+            "id": 14130,
+            "name": "Club Brugge II",
+            "logo": "https://media.api-sports.io/football/teams/14130.png"
+          },
+          "player": {
+            "id": 444463,
+            "name": "Andrej Vasovic"
+          },
+          "assist": {
+            "id": 551273,
+            "name": "Jakke Van Britsom"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 63,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 131623,
+            "name": "Mathias Francotte"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Time Wasting"
+        },
+        {
+          "time": {
+            "elapsed": 70,
+            "extra": null
+          },
+          "team": {
+            "id": 14130,
+            "name": "Club Brugge II",
+            "logo": "https://media.api-sports.io/football/teams/14130.png"
+          },
+          "player": {
+            "id": 496738,
+            "name": "Wisdom Mike"
+          },
+          "assist": {
+            "id": 570249,
+            "name": "Al-Hassan Kamara"
+          },
+          "type": "subst",
+          "detail": "Substitution 5",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 72,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 203220,
+            "name": "philipp wydra"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 392280,
+            "name": "Raymond Asante"
+          },
+          "assist": {
+            "id": 106895,
+            "name": "Corenthyn Lavie"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 203220,
+            "name": "philipp wydra"
+          },
+          "assist": {
+            "id": 492727,
+            "name": "Enzo Faty"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 131623,
+            "name": "Mathias Francotte"
+          },
+          "assist": {
+            "id": 482343,
+            "name": "Xavier Preijs"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 75,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 1943,
+            "name": "Dieumerci Ndongala"
+          },
+          "assist": {
+            "id": 439817,
+            "name": "Aboubacar Ali"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 75,
+            "extra": null
+          },
+          "team": {
+            "id": 5805,
+            "name": "Francs Borains",
+            "logo": "https://media.api-sports.io/football/teams/5805.png"
+          },
+          "player": {
+            "id": 1943,
+            "name": "Dieumerci Ndongala"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Var",
+          "detail": "Goal confirmed",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1576269,
+        "referee": "Lars Erbst",
+        "timezone": "UTC",
+        "date": "2026-12-19T19:30:00+00:00",
+        "timestamp": 1797708600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 751,
+          "name": "Vonovia Ruhrstadion",
+          "city": "Bochum"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 56,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 79,
+        "name": "2. Bundesliga",
+        "country": "Germany",
+        "logo": "https://media.api-sports.io/football/leagues/79.png",
+        "flag": "https://media.api-sports.io/flags/de.svg",
+        "season": 2026,
+        "round": "Regular Season - 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 176,
+          "name": "VfL Bochum",
+          "logo": "https://media.api-sports.io/football/teams/176.png",
+          "winner": false
+        },
+        "away": {
+          "id": 179,
+          "name": "1. FC Magdeburg",
+          "logo": "https://media.api-sports.io/football/teams/179.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 46,
+            "extra": null
+          },
+          "team": {
+            "id": 179,
+            "name": "1. FC Magdeburg",
+            "logo": "https://media.api-sports.io/football/teams/179.png"
+          },
+          "player": {
+            "id": 40460,
+            "name": "Mateusz Zukowski"
+          },
+          "assist": {
+            "id": 25126,
+            "name": "Barış Atik"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 55,
+            "extra": null
+          },
+          "team": {
+            "id": 179,
+            "name": "1. FC Magdeburg",
+            "logo": "https://media.api-sports.io/football/teams/179.png"
+          },
+          "player": {
+            "id": 25108,
+            "name": "Emmanuel Iyoha"
+          },
+          "assist": {
+            "id": 414474,
+            "name": "Felipe Chávez"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1647687,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:00:00+00:00",
+        "timestamp": 1797706800,
+        "periods": {
+          "first": 1797706800,
+          "second": 1797710400
+        },
+        "venue": {
+          "id": 1112,
+          "name": "Stade Municipal de Berkane",
+          "city": "Belkan"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 87,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 12,
+        "name": "CAF Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/12.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular season - 3",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 962,
+          "name": "Renaissance Berkane",
+          "logo": "https://media.api-sports.io/football/teams/962.png",
+          "winner": true
+        },
+        "away": {
+          "id": 6432,
+          "name": "Simba",
+          "logo": "https://media.api-sports.io/football/teams/6432.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 17,
+            "extra": null
+          },
+          "team": {
+            "id": 962,
+            "name": "Renaissance Berkane",
+            "logo": "https://media.api-sports.io/football/teams/962.png"
+          },
+          "player": {
+            "id": 390389,
+            "name": "H. Manaout"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 21,
+            "extra": null
+          },
+          "team": {
+            "id": 962,
+            "name": "Renaissance Berkane",
+            "logo": "https://media.api-sports.io/football/teams/962.png"
+          },
+          "player": {
+            "id": 8953,
+            "name": "I. Kandouss"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 34,
+            "extra": null
+          },
+          "team": {
+            "id": 6432,
+            "name": "Simba",
+            "logo": "https://media.api-sports.io/football/teams/6432.png"
+          },
+          "player": {
+            "id": 571737,
+            "name": "L. Gueye"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 53,
+            "extra": null
+          },
+          "team": {
+            "id": 6432,
+            "name": "Simba",
+            "logo": "https://media.api-sports.io/football/teams/6432.png"
+          },
+          "player": {
+            "id": 46621,
+            "name": "R. De Reuck"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Unsportsmanlike conduct"
+        },
+        {
+          "time": {
+            "elapsed": 54,
+            "extra": null
+          },
+          "team": {
+            "id": 962,
+            "name": "Renaissance Berkane",
+            "logo": "https://media.api-sports.io/football/teams/962.png"
+          },
+          "player": {
+            "id": 294303,
+            "name": "O. Lamlioui"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 69,
+            "extra": null
+          },
+          "team": {
+            "id": 6432,
+            "name": "Simba",
+            "logo": "https://media.api-sports.io/football/teams/6432.png"
+          },
+          "player": {
+            "id": 144885,
+            "name": "A. A. Oura"
+          },
+          "assist": {
+            "id": 46629,
+            "name": "K. Makgalwa"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 69,
+            "extra": null
+          },
+          "team": {
+            "id": 6432,
+            "name": "Simba",
+            "logo": "https://media.api-sports.io/football/teams/6432.png"
+          },
+          "player": {
+            "id": 46443,
+            "name": "N. Maema"
+          },
+          "assist": {
+            "id": 541494,
+            "name": "M. Abraham"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 74,
+            "extra": null
+          },
+          "team": {
+            "id": 962,
+            "name": "Renaissance Berkane",
+            "logo": "https://media.api-sports.io/football/teams/962.png"
+          },
+          "player": {
+            "id": 303488,
+            "name": "M. Essahel"
+          },
+          "assist": {
+            "id": 36561,
+            "name": "A. Khairi"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 79,
+            "extra": null
+          },
+          "team": {
+            "id": 962,
+            "name": "Renaissance Berkane",
+            "logo": "https://media.api-sports.io/football/teams/962.png"
+          },
+          "player": {
+            "id": 355936,
+            "name": "Y. Mehri"
+          },
+          "assist": {
+            "id": 665537,
+            "name": "H. Raji"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 79,
+            "extra": null
+          },
+          "team": {
+            "id": 962,
+            "name": "Renaissance Berkane",
+            "logo": "https://media.api-sports.io/football/teams/962.png"
+          },
+          "player": {
+            "id": 50270,
+            "name": "R. Mendes"
+          },
+          "assist": {
+            "id": 535182,
+            "name": "Y. El Kaabi"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 84,
+            "extra": null
+          },
+          "team": {
+            "id": 6432,
+            "name": "Simba",
+            "logo": "https://media.api-sports.io/football/teams/6432.png"
+          },
+          "player": {
+            "id": 3206,
+            "name": "S. Kapombe"
+          },
+          "assist": {
+            "id": 541550,
+            "name": "B. Msimu"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 85,
+            "extra": null
+          },
+          "team": {
+            "id": 6432,
+            "name": "Simba",
+            "logo": "https://media.api-sports.io/football/teams/6432.png"
+          },
+          "player": {
+            "id": 571737,
+            "name": "L. Gueye"
+          },
+          "assist": {
+            "id": 671943,
+            "name": "I. Doumbia"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1647691,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:00:00+00:00",
+        "timestamp": 1797706800,
+        "periods": {
+          "first": 1797706800,
+          "second": 1797710400
+        },
+        "venue": {
+          "id": null,
+          "name": "Stade d'Honneur",
+          "city": "Oujda"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 87,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 12,
+        "name": "CAF Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/12.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular season - 3",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 3453,
+          "name": "Maghreb Fès",
+          "logo": "https://media.api-sports.io/football/teams/3453.png",
+          "winner": true
+        },
+        "away": {
+          "id": 4417,
+          "name": "Horoya",
+          "logo": "https://media.api-sports.io/football/teams/4417.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 3,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 484771,
+            "name": "A. El Mahraoui"
+          },
+          "assist": {
+            "id": 36876,
+            "name": "A. Tahiri"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": 1
+          },
+          "team": {
+            "id": 4417,
+            "name": "Horoya",
+            "logo": "https://media.api-sports.io/football/teams/4417.png"
+          },
+          "player": {
+            "id": 580319,
+            "name": "L. Sylla"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 46,
+            "extra": null
+          },
+          "team": {
+            "id": 4417,
+            "name": "Horoya",
+            "logo": "https://media.api-sports.io/football/teams/4417.png"
+          },
+          "player": {
+            "id": 697000,
+            "name": "A. Sylla"
+          },
+          "assist": {
+            "id": 695917,
+            "name": "M. Sylla"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 52,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 484771,
+            "name": "A. El Mahraoui"
+          },
+          "assist": {
+            "id": 36876,
+            "name": "A. Tahiri"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 58,
+            "extra": null
+          },
+          "team": {
+            "id": 4417,
+            "name": "Horoya",
+            "logo": "https://media.api-sports.io/football/teams/4417.png"
+          },
+          "player": {
+            "id": 3132,
+            "name": "D. Camara"
+          },
+          "assist": {
+            "id": 695920,
+            "name": "M. Bah"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 60,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 522689,
+            "name": "M. El Gouj"
+          },
+          "assist": {
+            "id": 385475,
+            "name": "A. Harmach"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 60,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 596422,
+            "name": "A. K. Ouedraogo"
+          },
+          "assist": {
+            "id": 46430,
+            "name": "T. Mabasa"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 63,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 296808,
+            "name": "D. Titus"
+          },
+          "assist": {
+            "id": 304535,
+            "name": "M. Ouhrou"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 72,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 296808,
+            "name": "D. Titus"
+          },
+          "assist": {
+            "id": 129069,
+            "name": "S. Allouch"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 72,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 535216,
+            "name": "O. Noureddine"
+          },
+          "assist": {
+            "id": 336148,
+            "name": "H. Afsal"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 83,
+            "extra": null
+          },
+          "team": {
+            "id": 4417,
+            "name": "Horoya",
+            "logo": "https://media.api-sports.io/football/teams/4417.png"
+          },
+          "player": {
+            "id": 580319,
+            "name": "L. Sylla"
+          },
+          "assist": {
+            "id": 695910,
+            "name": "F. A. Camara"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 83,
+            "extra": null
+          },
+          "team": {
+            "id": 4417,
+            "name": "Horoya",
+            "logo": "https://media.api-sports.io/football/teams/4417.png"
+          },
+          "player": {
+            "id": 587420,
+            "name": "I. Kaba"
+          },
+          "assist": {
+            "id": 587422,
+            "name": "M. Mara"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 84,
+            "extra": null
+          },
+          "team": {
+            "id": 3453,
+            "name": "Maghreb Fès",
+            "logo": "https://media.api-sports.io/football/teams/3453.png"
+          },
+          "player": {
+            "id": 304535,
+            "name": "M. Ouhrou"
+          },
+          "assist": {
+            "id": 341493,
+            "name": "S. Ghedamsi"
+          },
+          "type": "subst",
+          "detail": "Substitution 5",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1647734,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:00:00+00:00",
+        "timestamp": 1797706800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Chatsworth Stadium",
+          "city": "Chatsworth"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 88,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 20,
+        "name": "CAF Confederation Cup",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/20.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Caf Confederation Cup - 3",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 24757,
+          "name": "Durban City",
+          "logo": "https://media.api-sports.io/football/teams/24757.png",
+          "winner": false
+        },
+        "away": {
+          "id": 12424,
+          "name": "Al Ahli Tripoli",
+          "logo": "https://media.api-sports.io/football/teams/12424.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 5
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 12,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Mohamed El-Munir"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 28,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": 179699,
+            "name": "Fiston Mayele"
+          },
+          "assist": {
+            "id": null,
+            "name": "Hamdou Elhouni"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": null
+          },
+          "team": {
+            "id": 24757,
+            "name": "Durban City",
+            "logo": "https://media.api-sports.io/football/teams/24757.png"
+          },
+          "player": {
+            "id": 642698,
+            "name": "Kabelo Mofokeng"
+          },
+          "assist": {
+            "id": 98928,
+            "name": "Tashreeq Morris"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 72,
+            "extra": null
+          },
+          "team": {
+            "id": 24757,
+            "name": "Durban City",
+            "logo": "https://media.api-sports.io/football/teams/24757.png"
+          },
+          "player": {
+            "id": 210033,
+            "name": "Ethan Brooks"
+          },
+          "assist": {
+            "id": null,
+            "name": "L. Koapeng"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 74,
+            "extra": null
+          },
+          "team": {
+            "id": 24757,
+            "name": "Durban City",
+            "logo": "https://media.api-sports.io/football/teams/24757.png"
+          },
+          "player": {
+            "id": 3040,
+            "name": "Salim Magoola"
+          },
+          "assist": {
+            "id": 309711,
+            "name": "Aden Joel Dreyer"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 76,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Muaid Ellafi"
+          },
+          "assist": {
+            "id": 46258,
+            "name": "Fagrie Lakay"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 76,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": 179699,
+            "name": "Fiston Mayele"
+          },
+          "assist": {
+            "id": null,
+            "name": "Ezzeddin Amer Faraj El Maremi"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 81,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "J. Girumugisha"
+          },
+          "assist": {
+            "id": 46258,
+            "name": "Fagrie Lakay"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 82,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": 4569,
+            "name": "Mohamed Amine Tougai"
+          },
+          "assist": {
+            "id": 294697,
+            "name": "H.Dehiri"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 82,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Moatasem Al Musrati"
+          },
+          "assist": {
+            "id": null,
+            "name": "Maruwan Alhibeeshi"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 83,
+            "extra": null
+          },
+          "team": {
+            "id": 24757,
+            "name": "Durban City",
+            "logo": "https://media.api-sports.io/football/teams/24757.png"
+          },
+          "player": {
+            "id": 437058,
+            "name": "Lifa Sylvester Makua"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 83,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Ezzeddin Amer Faraj El Maremi"
+          },
+          "assist": {
+            "id": 46258,
+            "name": "Fagrie Lakay"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 85,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Mohamed El-Munir"
+          },
+          "assist": {
+            "id": null,
+            "name": "Mohammed Alajnaf"
+          },
+          "type": "subst",
+          "detail": "Substitution 5",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 86,
+            "extra": null
+          },
+          "team": {
+            "id": 12424,
+            "name": "Al Ahli Tripoli",
+            "logo": "https://media.api-sports.io/football/teams/12424.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Hamdou Elhouni"
+          },
+          "assist": {
+            "id": null,
+            "name": "J. Girumugisha"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1647735,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:00:00+00:00",
+        "timestamp": 1797706800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Stade Prince Moulay Abdallah",
+          "city": "Rabat"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 87,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 20,
+        "name": "CAF Confederation Cup",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/20.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Caf Confederation Cup - 3",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 969,
+          "name": "FAR Rabat",
+          "logo": "https://media.api-sports.io/football/teams/969.png",
+          "winner": null
+        },
+        "away": {
+          "id": 8057,
+          "name": "Azam",
+          "logo": "https://media.api-sports.io/football/teams/8057.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 29,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 152937,
+            "name": "Abdelfettah Hadraf"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 59,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 283842,
+            "name": "Mohcine Bouriga"
+          },
+          "assist": {
+            "id": 296299,
+            "name": "Salaheddine Errahouli"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 59,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 44538,
+            "name": "Ahmed Hammoudan"
+          },
+          "assist": {
+            "id": 573992,
+            "name": "Allan Okello"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 69,
+            "extra": null
+          },
+          "team": {
+            "id": 8057,
+            "name": "Azam",
+            "logo": "https://media.api-sports.io/football/teams/8057.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Yahya Zaydi Omari"
+          },
+          "assist": {
+            "id": null,
+            "name": "Abdulkarim Kassim Kiswanya"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 69,
+            "extra": null
+          },
+          "team": {
+            "id": 8057,
+            "name": "Azam",
+            "logo": "https://media.api-sports.io/football/teams/8057.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Enoch Molia"
+          },
+          "assist": {
+            "id": null,
+            "name": "Zidane Ally Sereri"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 152937,
+            "name": "Abdelfettah Hadraf"
+          },
+          "assist": {
+            "id": null,
+            "name": "Jephté Kitambala Bola"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 77,
+            "extra": null
+          },
+          "team": {
+            "id": 8057,
+            "name": "Azam",
+            "logo": "https://media.api-sports.io/football/teams/8057.png"
+          },
+          "player": {
+            "id": 393106,
+            "name": "Kipré Zunon"
+          },
+          "assist": {
+            "id": null,
+            "name": "Hassan Mubiru"
+          },
+          "type": "subst",
+          "detail": "Substitution 3",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 85,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 104801,
+            "name": "Merveil Ndockyt"
+          },
+          "assist": {
+            "id": 350523,
+            "name": "Nadir Lougmani"
+          },
+          "type": "subst",
+          "detail": "Substitution 4",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 85,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 123641,
+            "name": "To Carneiro"
+          },
+          "assist": {
+            "id": 190572,
+            "name": "Jamal Ech-Chammakh"
+          },
+          "type": "subst",
+          "detail": "Substitution 5",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1550238,
+        "referee": "Andrea Colombo",
+        "timezone": "UTC",
+        "date": "2026-12-19T19:45:00+00:00",
+        "timestamp": 1797709500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 910,
+          "name": "Stadio Olimpico",
+          "city": "Rome"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 135,
+        "name": "Serie A",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/135.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Regular Season - 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 497,
+          "name": "AS Roma",
+          "logo": "https://media.api-sports.io/football/teams/497.png",
+          "winner": false
+        },
+        "away": {
+          "id": 496,
+          "name": "Juventus",
+          "logo": "https://media.api-sports.io/football/teams/496.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 18,
+            "extra": null
+          },
+          "team": {
+            "id": 496,
+            "name": "Juventus",
+            "logo": "https://media.api-sports.io/football/teams/496.png"
+          },
+          "player": {
+            "id": 21104,
+            "name": "Randal Kolo Muani"
+          },
+          "assist": {
+            "id": 1929,
+            "name": "Jhon Lucumi"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 39,
+            "extra": null
+          },
+          "team": {
+            "id": 497,
+            "name": "AS Roma",
+            "logo": "https://media.api-sports.io/football/teams/497.png"
+          },
+          "player": {
+            "id": 323936,
+            "name": "Matias Soule"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Dissent"
+        },
+        {
+          "time": {
+            "elapsed": 42,
+            "extra": null
+          },
+          "team": {
+            "id": 496,
+            "name": "Juventus",
+            "logo": "https://media.api-sports.io/football/teams/496.png"
+          },
+          "player": {
+            "id": 158054,
+            "name": "Nick Woltemade"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 44,
+            "extra": null
+          },
+          "team": {
+            "id": 497,
+            "name": "AS Roma",
+            "logo": "https://media.api-sports.io/football/teams/497.png"
+          },
+          "player": {
+            "id": 30432,
+            "name": "Marten de Roon"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1558710,
+        "referee": "Erik Lambrechts",
+        "timezone": "UTC",
+        "date": "2026-12-19T19:45:00+00:00",
+        "timestamp": 1797709500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 177,
+          "name": "Stade du Pays de Charleroi",
+          "city": "Charleroi"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 144,
+        "name": "Jupiler Pro League",
+        "country": "Belgium",
+        "logo": "https://media.api-sports.io/football/leagues/144.png",
+        "flag": "https://media.api-sports.io/flags/be.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 736,
+          "name": "Charleroi",
+          "logo": "https://media.api-sports.io/football/teams/736.png",
+          "winner": null
+        },
+        "away": {
+          "id": 742,
+          "name": "Genk",
+          "logo": "https://media.api-sports.io/football/teams/742.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 23,
+            "extra": null
+          },
+          "team": {
+            "id": 742,
+            "name": "Genk",
+            "logo": "https://media.api-sports.io/football/teams/742.png"
+          },
+          "player": {
+            "id": 341226,
+            "name": "Rafiu Durosinmi"
+          },
+          "assist": {
+            "id": 413237,
+            "name": "Aaron Bibout"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 34,
+            "extra": null
+          },
+          "team": {
+            "id": 742,
+            "name": "Genk",
+            "logo": "https://media.api-sports.io/football/teams/742.png"
+          },
+          "player": {
+            "id": 377326,
+            "name": "Kevin Amaro"
+          },
+          "assist": {
+            "id": 380647,
+            "name": "Noah Adedeji-Sternberg"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 41,
+            "extra": null
+          },
+          "team": {
+            "id": 736,
+            "name": "Charleroi",
+            "logo": "https://media.api-sports.io/football/teams/736.png"
+          },
+          "player": {
+            "id": 317979,
+            "name": "Jakob Napoleon Romsaas"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1558711,
+        "referee": "Nicolas Laforge",
+        "timezone": "UTC",
+        "date": "2026-12-19T19:45:00+00:00",
+        "timestamp": 1797709500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 20335,
+          "name": "Soeverein Stadion",
+          "city": "Lommel"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 144,
+        "name": "Jupiler Pro League",
+        "country": "Belgium",
+        "logo": "https://media.api-sports.io/football/leagues/144.png",
+        "flag": "https://media.api-sports.io/flags/be.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 259,
+          "name": "Lommel United",
+          "logo": "https://media.api-sports.io/football/teams/259.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5902,
+          "name": "RAAL La Louvière",
+          "logo": "https://media.api-sports.io/football/teams/5902.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 25,
+            "extra": null
+          },
+          "team": {
+            "id": 259,
+            "name": "Lommel United",
+            "logo": "https://media.api-sports.io/football/teams/259.png"
+          },
+          "player": {
+            "id": 129125,
+            "name": "Shawn Adewoye"
+          },
+          "assist": {
+            "id": 336582,
+            "name": "Tristan Gooijer"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 29,
+            "extra": null
+          },
+          "team": {
+            "id": 5902,
+            "name": "RAAL La Louvière",
+            "logo": "https://media.api-sports.io/football/teams/5902.png"
+          },
+          "player": {
+            "id": 191651,
+            "name": "Nolan Gillot"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 39,
+            "extra": null
+          },
+          "team": {
+            "id": 259,
+            "name": "Lommel United",
+            "logo": "https://media.api-sports.io/football/teams/259.png"
+          },
+          "player": {
+            "id": 474378,
+            "name": "Don-Angelo Konadu"
+          },
+          "assist": {
+            "id": 368909,
+            "name": "Stredair Appuah"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": 1
+          },
+          "team": {
+            "id": 5902,
+            "name": "RAAL La Louvière",
+            "logo": "https://media.api-sports.io/football/teams/5902.png"
+          },
+          "player": {
+            "id": 313152,
+            "name": "Zsombor Gruber"
+          },
+          "assist": {
+            "id": 2028,
+            "name": "Ismaila Cheick Coulibaly"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1585409,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-19T19:45:00+00:00",
+        "timestamp": 1797709500,
+        "periods": {
+          "first": 1797709500,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "The Lamb Ground",
+          "city": "Tamworth"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
+        }
+      },
+      "league": {
+        "id": 43,
+        "name": "National League",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/43.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "season": 2026,
+        "round": "Regular Season - 23",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 7752,
+          "name": "Tamworth",
+          "logo": "https://media.api-sports.io/football/teams/7752.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1366,
+          "name": "Hartlepool",
+          "logo": "https://media.api-sports.io/football/teams/1366.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 2,
+            "extra": null
+          },
+          "team": {
+            "id": 1366,
+            "name": "Hartlepool",
+            "logo": "https://media.api-sports.io/football/teams/1366.png"
+          },
+          "player": {
+            "id": 17798,
+            "name": "R. Lovett"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Own Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 8,
+            "extra": null
+          },
+          "team": {
+            "id": 7752,
+            "name": "Tamworth",
+            "logo": "https://media.api-sports.io/football/teams/7752.png"
+          },
+          "player": {
+            "id": 538418,
+            "name": "K. Donnelly"
+          },
+          "assist": {
+            "id": 626579,
+            "name": "R. Carter"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 14,
+            "extra": null
+          },
+          "team": {
+            "id": 7752,
+            "name": "Tamworth",
+            "logo": "https://media.api-sports.io/football/teams/7752.png"
+          },
+          "player": {
+            "id": 694855,
+            "name": "H. Curtis"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 44,
+            "extra": null
+          },
+          "team": {
+            "id": 1366,
+            "name": "Hartlepool",
+            "logo": "https://media.api-sports.io/football/teams/1366.png"
+          },
+          "player": {
+            "id": 282724,
+            "name": "J. Benn"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        }
+      ]
     }
   ],
   "today": [
