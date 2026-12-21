@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "fetchedAt": "2026-12-21T01:14:29.631Z",
+  "fetchedAt": "2026-12-21T07:16:57.755Z",
   "live": [
     {
       "fixture": {
@@ -151,7 +151,7 @@
         "timestamp": 1797811200,
         "periods": {
           "first": 1797811200,
-          "second": null
+          "second": 1797814800
         },
         "venue": {
           "id": null,
@@ -159,9 +159,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -180,27 +180,27 @@
           "id": 8235,
           "name": "Bubali",
           "logo": "https://media.api-sports.io/football/teams/8235.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 8242,
           "name": "River Plate",
           "logo": "https://media.api-sports.io/football/teams/8242.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 6,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 6,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -221,17 +221,17 @@
         "timestamp": 1797811200,
         "periods": {
           "first": 1797811200,
-          "second": null
+          "second": 1797814800
         },
         "venue": {
-          "id": null,
+          "id": 2463,
           "name": "Estadio Manuel Felipe Carrera",
           "city": "Guatemala City"
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -250,18 +250,18 @@
           "id": 3665,
           "name": "Municipal",
           "logo": "https://media.api-sports.io/football/teams/3665.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 3667,
           "name": "Xelajú",
           "logo": "https://media.api-sports.io/football/teams/3667.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "score": {
         "halftime": {
@@ -269,8 +269,8 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -285,7 +285,7 @@
     {
       "fixture": {
         "id": 1593725,
-        "referee": null,
+        "referee": "Alexander King",
         "timezone": "UTC",
         "date": "2026-12-21T08:00:00+00:00",
         "timestamp": 1797840000,
@@ -1586,6 +1586,76 @@
           "id": 24739,
           "name": "Roma U20",
           "logo": "https://media.api-sports.io/football/teams/24739.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1604102,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-21T12:00:00+00:00",
+        "timestamp": 1797854400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 308,
+        "name": "Division 1",
+        "country": "Saudi-Arabia",
+        "logo": "https://media.api-sports.io/football/leagues/308.png",
+        "flag": "https://media.api-sports.io/flags/sa.svg",
+        "season": 2026,
+        "round": "Regular Season - 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2955,
+          "name": "Al Jeel",
+          "logo": "https://media.api-sports.io/football/teams/2955.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2966,
+          "name": "Al Bukayriyah",
+          "logo": "https://media.api-sports.io/football/teams/2966.png",
           "winner": null
         }
       },
@@ -3854,76 +3924,6 @@
     },
     {
       "fixture": {
-        "id": 1604102,
-        "referee": null,
-        "timezone": "UTC",
-        "date": "2026-12-21T14:35:00+00:00",
-        "timestamp": 1797863700,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 308,
-        "name": "Division 1",
-        "country": "Saudi-Arabia",
-        "logo": "https://media.api-sports.io/football/leagues/308.png",
-        "flag": "https://media.api-sports.io/flags/sa.svg",
-        "season": 2026,
-        "round": "Regular Season - 16",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 2955,
-          "name": "Al Jeel",
-          "logo": "https://media.api-sports.io/football/teams/2955.png",
-          "winner": null
-        },
-        "away": {
-          "id": 2966,
-          "name": "Al Bukayriyah",
-          "logo": "https://media.api-sports.io/football/teams/2966.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1603051,
         "referee": null,
         "timezone": "UTC",
@@ -5605,7 +5605,7 @@
     {
       "fixture": {
         "id": 1657302,
-        "referee": null,
+        "referee": "Ola Hobber Nilsen",
         "timezone": "UTC",
         "date": "2026-12-21T17:00:00+00:00",
         "timestamp": 1797872400,
@@ -6515,7 +6515,7 @@
     {
       "fixture": {
         "id": 1570074,
-        "referee": null,
+        "referee": "Gorka Etayo Herrera",
         "timezone": "UTC",
         "date": "2026-12-21T19:30:00+00:00",
         "timestamp": 1797881400,
@@ -6865,7 +6865,7 @@
     {
       "fixture": {
         "id": 1570494,
-        "referee": null,
+        "referee": "Jesus Gil Manzano",
         "timezone": "UTC",
         "date": "2026-12-21T20:00:00+00:00",
         "timestamp": 1797883200,
