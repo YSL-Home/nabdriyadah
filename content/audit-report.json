@@ -1,21 +1,33 @@
 {
-  "date": "2026-12-22T08:15:57.340Z",
-  "total": 10092,
+  "date": "2026-12-22T16:05:39.211Z",
+  "total": 10115,
   "fixes": [],
   "warnings": [
     {
       "type": "missing_en_title",
-      "count": 6479,
+      "count": 6497,
       "action": "needs_llm_backfill"
     },
     {
       "type": "missing_fr_title",
-      "count": 7765,
+      "count": 7788,
       "action": "needs_llm_backfill"
     },
     {
       "type": "duplicate_articles",
       "items": [
+        {
+          "slug": "ft-1drv8o",
+          "duplicate_of": "ft-sgie9g"
+        },
+        {
+          "slug": "ft-xt87u5",
+          "duplicate_of": "ft-1wdu38"
+        },
+        {
+          "slug": "ft-1c39zb",
+          "duplicate_of": "ft-1tvxa8"
+        },
         {
           "slug": "ft-sm0h92",
           "duplicate_of": "ft-1tryhq"
@@ -89,8 +101,12 @@
           "duplicate_of": "ft-10rwjo"
         },
         {
+          "slug": "tennis-psgac9-1797926447051",
+          "duplicate_of": "tennis-psgac9-1797954631445"
+        },
+        {
           "slug": "tennis-psgac9",
-          "duplicate_of": "tennis-psgac9-1797926447051"
+          "duplicate_of": "tennis-psgac9-1797954631445"
         },
         {
           "slug": "ft-isjcw9",
@@ -11383,9 +11399,9 @@
     "fixes_applied": 0,
     "warnings": 3,
     "missing_images": 0,
-    "missing_en_title": 6479,
-    "missing_fr_title": 7765,
+    "missing_en_title": 6497,
+    "missing_fr_title": 7788,
     "sport_mismatches_fixed": 0,
-    "duplicates": 2840
+    "duplicates": 2844
   }
 }
