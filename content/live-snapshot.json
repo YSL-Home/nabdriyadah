@@ -1,16 +1,154 @@
 {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T13:43:22.949Z",
+  "fetchedAt": "2026-12-26T18:25:36.275Z",
   "live": [
     {
       "fixture": {
-        "id": 1660714,
+        "id": 1556746,
         "referee": null,
         "timezone": "UTC",
-        "date": "2026-12-25T19:50:00+00:00",
-        "timestamp": 1798228200,
+        "date": "2026-12-26T17:45:00+00:00",
+        "timestamp": 1798307100,
         "periods": {
-          "first": 1798228200,
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 19215,
+          "name": "The BBSP Stadium Rugby Park",
+          "city": "Kilmarnock"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 40,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 179,
+        "name": "Premiership",
+        "country": "Scotland",
+        "logo": "https://media.api-sports.io/football/leagues/179.png",
+        "flag": "https://media.api-sports.io/flags/gb-sct.svg",
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 250,
+          "name": "Kilmarnock",
+          "logo": "https://media.api-sports.io/football/teams/250.png",
+          "winner": false
+        },
+        "away": {
+          "id": 257,
+          "name": "Rangers",
+          "logo": "https://media.api-sports.io/football/teams/257.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 2
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 6,
+            "extra": null
+          },
+          "team": {
+            "id": 257,
+            "name": "Rangers",
+            "logo": "https://media.api-sports.io/football/teams/257.png"
+          },
+          "player": {
+            "id": 322882,
+            "name": "Emmanuel Fernandez"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 18,
+            "extra": null
+          },
+          "team": {
+            "id": 257,
+            "name": "Rangers",
+            "logo": "https://media.api-sports.io/football/teams/257.png"
+          },
+          "player": {
+            "id": 280305,
+            "name": "Ryan Naderi"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Var",
+          "detail": "Penalty cancelled",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 32,
+            "extra": null
+          },
+          "team": {
+            "id": 257,
+            "name": "Rangers",
+            "logo": "https://media.api-sports.io/football/teams/257.png"
+          },
+          "player": {
+            "id": 280305,
+            "name": "Ryan Naderi"
+          },
+          "assist": {
+            "id": 2120,
+            "name": "Nicolas Raskin"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1621438,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T17:45:00+00:00",
+        "timestamp": 1798307100,
+        "periods": {
+          "first": 1798307100,
           "second": null
         },
         "venue": {
@@ -19,33 +157,33 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 37,
           "extra": null
         }
       },
       "league": {
-        "id": 762,
-        "name": "Premier League",
-        "country": "Mauritania",
-        "logo": "https://media.api-sports.io/football/leagues/762.png",
-        "flag": "https://media.api-sports.io/flags/mr.svg",
+        "id": 496,
+        "name": "Liga Alef",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/496.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
         "season": 2026,
-        "round": "Regular Season - 12",
-        "standings": true
+        "round": "North - 16",
+        "standings": false
       },
       "teams": {
         "home": {
-          "id": 20470,
-          "name": "Gendrim",
-          "logo": "https://media.api-sports.io/football/teams/20470.png",
+          "id": 6197,
+          "name": "Maccabi Neve Sha'anan",
+          "logo": "https://media.api-sports.io/football/teams/6197.png",
           "winner": true
         },
         "away": {
-          "id": 16172,
-          "name": "Nouakchott King's",
-          "logo": "https://media.api-sports.io/football/teams/16172.png",
+          "id": 4487,
+          "name": "Hapoel Nazareth Illit",
+          "logo": "https://media.api-sports.io/football/teams/4487.png",
           "winner": false
         }
       },
@@ -74,13 +212,129 @@
       "events": [
         {
           "time": {
-            "elapsed": 7,
+            "elapsed": 19,
             "extra": null
           },
           "team": {
-            "id": 20470,
-            "name": "Gendrim",
-            "logo": "https://media.api-sports.io/football/teams/20470.png"
+            "id": 6197,
+            "name": "Maccabi Neve Sha'anan",
+            "logo": "https://media.api-sports.io/football/teams/6197.png"
+          },
+          "player": {
+            "id": 628544,
+            "name": "W. Darwish"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 21,
+            "extra": null
+          },
+          "team": {
+            "id": 4487,
+            "name": "Hapoel Nazareth Illit",
+            "logo": "https://media.api-sports.io/football/teams/4487.png"
+          },
+          "player": {
+            "id": 638532,
+            "name": "R. Ashmouz"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Red Card",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1648060,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T18:00:00+00:00",
+        "timestamp": 1798308000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 866,
+          "name": "Taddi Malcha",
+          "city": "Jerusalem"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 24,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 384,
+        "name": "State Cup",
+        "country": "Israel",
+        "logo": "https://media.api-sports.io/football/leagues/384.png",
+        "flag": "https://media.api-sports.io/flags/il.svg",
+        "season": 2026,
+        "round": "Round of 32",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 657,
+          "name": "Beitar Jerusalem",
+          "logo": "https://media.api-sports.io/football/teams/657.png",
+          "winner": true
+        },
+        "away": {
+          "id": 4507,
+          "name": "Ashdod",
+          "logo": "https://media.api-sports.io/football/teams/4507.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 22,
+            "extra": null
+          },
+          "team": {
+            "id": 657,
+            "name": "Beitar Jerusalem",
+            "logo": "https://media.api-sports.io/football/teams/657.png"
           },
           "player": {
             "id": null,
@@ -89,6 +343,1302 @@
           "assist": {
             "id": null,
             "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1657504,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T18:00:00+00:00",
+        "timestamp": 1798308000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 1108,
+          "name": "Stade Saniat Rmel",
+          "city": "Tetouan"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 24,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 200,
+        "name": "Botola Pro",
+        "country": "Morocco",
+        "logo": "https://media.api-sports.io/football/leagues/200.png",
+        "flag": "https://media.api-sports.io/flags/ma.svg",
+        "season": 2026,
+        "round": "Regular Season - 12",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 965,
+          "name": "Moghreb Tetouan",
+          "logo": "https://media.api-sports.io/football/teams/965.png",
+          "winner": false
+        },
+        "away": {
+          "id": 969,
+          "name": "FAR Rabat",
+          "logo": "https://media.api-sports.io/football/teams/969.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 7,
+            "extra": null
+          },
+          "team": {
+            "id": 969,
+            "name": "FAR Rabat",
+            "logo": "https://media.api-sports.io/football/teams/969.png"
+          },
+          "player": {
+            "id": 146769,
+            "name": "Anas Bach"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1558722,
+        "referee": "Wesli De Cremer",
+        "timezone": "UTC",
+        "date": "2026-12-26T17:15:00+00:00",
+        "timestamp": 1798305300,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 186,
+          "name": "Den Dreef Stadium",
+          "city": "Heverley"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 50,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 144,
+        "name": "Jupiler Pro League",
+        "country": "Belgium",
+        "logo": "https://media.api-sports.io/football/leagues/144.png",
+        "flag": "https://media.api-sports.io/flags/be.svg",
+        "season": 2026,
+        "round": "Regular Season - 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 260,
+          "name": "OH Leuven",
+          "logo": "https://media.api-sports.io/football/teams/260.png",
+          "winner": null
+        },
+        "away": {
+          "id": 261,
+          "name": "KVC Westerlo",
+          "logo": "https://media.api-sports.io/football/teams/261.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 25,
+            "extra": null
+          },
+          "team": {
+            "id": 260,
+            "name": "OH Leuven",
+            "logo": "https://media.api-sports.io/football/teams/260.png"
+          },
+          "player": {
+            "id": 8487,
+            "name": "Birger Verstraete"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1611421,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T17:00:00+00:00",
+        "timestamp": 1798304400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 16,
+          "name": "Nelson Mandela Stadium",
+          "city": "Baraki"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 60,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 186,
+        "name": "Ligue 1",
+        "country": "Algeria",
+        "logo": "https://media.api-sports.io/football/leagues/186.png",
+        "flag": "https://media.api-sports.io/flags/dz.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 904,
+          "name": "CR Belouizdad",
+          "logo": "https://media.api-sports.io/football/teams/904.png",
+          "winner": null
+        },
+        "away": {
+          "id": 10780,
+          "name": "Olympique Akbou",
+          "logo": "https://media.api-sports.io/football/teams/10780.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 10,
+            "extra": null
+          },
+          "team": {
+            "id": 10780,
+            "name": "Olympique Akbou",
+            "logo": "https://media.api-sports.io/football/teams/10780.png"
+          },
+          "player": {
+            "id": 212178,
+            "name": "ramdane hitala"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 42,
+            "extra": null
+          },
+          "team": {
+            "id": 10780,
+            "name": "Olympique Akbou",
+            "logo": "https://media.api-sports.io/football/teams/10780.png"
+          },
+          "player": {
+            "id": 4941,
+            "name": "W. Zamoum"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": 3
+          },
+          "team": {
+            "id": 904,
+            "name": "CR Belouizdad",
+            "logo": "https://media.api-sports.io/football/teams/904.png"
+          },
+          "player": {
+            "id": null,
+            "name": "bilal boukerchaoui"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1628088,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T16:30:00+00:00",
+        "timestamp": 1798302600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 5
+        }
+      },
+      "league": {
+        "id": 542,
+        "name": "Iraqi League",
+        "country": "Iraq",
+        "logo": "https://media.api-sports.io/football/leagues/542.png",
+        "flag": "https://media.api-sports.io/flags/iq.svg",
+        "season": 2026,
+        "round": "Regular Season - 18",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 15547,
+          "name": "Zakho",
+          "logo": "https://media.api-sports.io/football/teams/15547.png",
+          "winner": null
+        },
+        "away": {
+          "id": 20463,
+          "name": "Duhok",
+          "logo": "https://media.api-sports.io/football/teams/20463.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 9,
+            "extra": null
+          },
+          "team": {
+            "id": 15547,
+            "name": "Zakho",
+            "logo": "https://media.api-sports.io/football/teams/15547.png"
+          },
+          "player": {
+            "id": 546505,
+            "name": "Sherzod Temirov"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 31,
+            "extra": null
+          },
+          "team": {
+            "id": 15547,
+            "name": "Zakho",
+            "logo": "https://media.api-sports.io/football/teams/15547.png"
+          },
+          "player": {
+            "id": 7694,
+            "name": "Sherko Kareem Lateef Gubari"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 38,
+            "extra": null
+          },
+          "team": {
+            "id": 20463,
+            "name": "Duhok",
+            "logo": "https://media.api-sports.io/football/teams/20463.png"
+          },
+          "player": {
+            "id": 680909,
+            "name": "Younis Hamoud"
+          },
+          "assist": {
+            "id": 42334,
+            "name": "Mahmoud Al Mawas"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 57,
+            "extra": null
+          },
+          "team": {
+            "id": 15547,
+            "name": "Zakho",
+            "logo": "https://media.api-sports.io/football/teams/15547.png"
+          },
+          "player": {
+            "id": 453073,
+            "name": "Akam Hashim"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 61,
+            "extra": null
+          },
+          "team": {
+            "id": 15547,
+            "name": "Zakho",
+            "logo": "https://media.api-sports.io/football/teams/15547.png"
+          },
+          "player": {
+            "id": 546505,
+            "name": "Sherzod Temirov"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 65,
+            "extra": null
+          },
+          "team": {
+            "id": 15547,
+            "name": "Zakho",
+            "logo": "https://media.api-sports.io/football/teams/15547.png"
+          },
+          "player": {
+            "id": null,
+            "name": "Haron Ahmed Zubair"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 72,
+            "extra": null
+          },
+          "team": {
+            "id": 20463,
+            "name": "Duhok",
+            "logo": "https://media.api-sports.io/football/teams/20463.png"
+          },
+          "player": {
+            "id": 85060,
+            "name": "Ahmad Allée"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 73,
+            "extra": null
+          },
+          "team": {
+            "id": 15547,
+            "name": "Zakho",
+            "logo": "https://media.api-sports.io/football/teams/15547.png"
+          },
+          "player": {
+            "id": 7694,
+            "name": "Sherko Kareem Lateef Gubari"
+          },
+          "assist": {
+            "id": 53891,
+            "name": "Amjed Attwan"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 86,
+            "extra": null
+          },
+          "team": {
+            "id": 20463,
+            "name": "Duhok",
+            "logo": "https://media.api-sports.io/football/teams/20463.png"
+          },
+          "player": {
+            "id": 485818,
+            "name": "Reda Majji"
+          },
+          "assist": {
+            "id": 198951,
+            "name": "Hady Saleh Karim"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 86,
+            "extra": null
+          },
+          "team": {
+            "id": 20463,
+            "name": "Duhok",
+            "logo": "https://media.api-sports.io/football/teams/20463.png"
+          },
+          "player": {
+            "id": 48096,
+            "name": "Rewan Amin"
+          },
+          "assist": {
+            "id": 303990,
+            "name": "Sina Asadbeigi"
+          },
+          "type": "subst",
+          "detail": "Substitution 2",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1660718,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T17:00:00+00:00",
+        "timestamp": 1798304400,
+        "periods": {
+          "first": 1798304400,
+          "second": 1798308000
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 64,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 762,
+        "name": "Premier League",
+        "country": "Mauritania",
+        "logo": "https://media.api-sports.io/football/leagues/762.png",
+        "flag": "https://media.api-sports.io/flags/mr.svg",
+        "season": 2026,
+        "round": "Regular Season - 12",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 20469,
+          "name": "Chemal",
+          "logo": "https://media.api-sports.io/football/teams/20469.png",
+          "winner": true
+        },
+        "away": {
+          "id": 21987,
+          "name": "Pompiers",
+          "logo": "https://media.api-sports.io/football/teams/21987.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 15,
+            "extra": null
+          },
+          "team": {
+            "id": 20469,
+            "name": "Chemal",
+            "logo": "https://media.api-sports.io/football/teams/20469.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 30,
+            "extra": null
+          },
+          "team": {
+            "id": 20469,
+            "name": "Chemal",
+            "logo": "https://media.api-sports.io/football/teams/20469.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1661421,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T17:00:00+00:00",
+        "timestamp": 1798304400,
+        "periods": {
+          "first": 1798304400,
+          "second": 1798308000
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 67,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 201,
+        "name": "Botola 2",
+        "country": "Morocco",
+        "logo": "https://media.api-sports.io/football/leagues/201.png",
+        "flag": "https://media.api-sports.io/flags/ma.svg",
+        "season": 2026,
+        "round": "Regular Season - 14",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 25058,
+          "name": "Yacoub El Mansour",
+          "logo": "https://media.api-sports.io/football/teams/25058.png",
+          "winner": null
+        },
+        "away": {
+          "id": 975,
+          "name": "Olympique Safi",
+          "logo": "https://media.api-sports.io/football/teams/975.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "fixture": {
+        "id": 1666665,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T16:30:00+00:00",
+        "timestamp": 1798302600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Stade Fode Wade",
+          "city": "Diourbel"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 5
+        }
+      },
+      "league": {
+        "id": 403,
+        "name": "Ligue 1",
+        "country": "Senegal",
+        "logo": "https://media.api-sports.io/football/leagues/403.png",
+        "flag": "https://media.api-sports.io/flags/sn.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5552,
+          "name": "Diambars",
+          "logo": "https://media.api-sports.io/football/teams/5552.png",
+          "winner": null
+        },
+        "away": {
+          "id": 13172,
+          "name": "DSC",
+          "logo": "https://media.api-sports.io/football/teams/13172.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 14,
+            "extra": null
+          },
+          "team": {
+            "id": 5552,
+            "name": "Diambars",
+            "logo": "https://media.api-sports.io/football/teams/5552.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 31,
+            "extra": null
+          },
+          "team": {
+            "id": 13172,
+            "name": "DSC",
+            "logo": "https://media.api-sports.io/football/teams/13172.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1666666,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T16:30:00+00:00",
+        "timestamp": 1798302600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": 3
+        }
+      },
+      "league": {
+        "id": 403,
+        "name": "Ligue 1",
+        "country": "Senegal",
+        "logo": "https://media.api-sports.io/football/leagues/403.png",
+        "flag": "https://media.api-sports.io/flags/sn.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 28349,
+          "name": "Essamaye",
+          "logo": "https://media.api-sports.io/football/teams/28349.png",
+          "winner": false
+        },
+        "away": {
+          "id": 25068,
+          "name": "HLM",
+          "logo": "https://media.api-sports.io/football/teams/25068.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 43,
+            "extra": null
+          },
+          "team": {
+            "id": 25068,
+            "name": "HLM",
+            "logo": "https://media.api-sports.io/football/teams/25068.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1666667,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T16:30:00+00:00",
+        "timestamp": 1798302600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 403,
+        "name": "Ligue 1",
+        "country": "Senegal",
+        "logo": "https://media.api-sports.io/football/leagues/403.png",
+        "flag": "https://media.api-sports.io/flags/sn.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 25070,
+          "name": "Wally Daan",
+          "logo": "https://media.api-sports.io/football/teams/25070.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5296,
+          "name": "Teungueth",
+          "logo": "https://media.api-sports.io/football/teams/5296.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 31,
+            "extra": null
+          },
+          "team": {
+            "id": 5296,
+            "name": "Teungueth",
+            "logo": "https://media.api-sports.io/football/teams/5296.png"
+          },
+          "player": {
+            "id": null,
+            "name": null
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": null
+        }
+      ]
+    },
+    {
+      "fixture": {
+        "id": 1666668,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-26T17:00:00+00:00",
+        "timestamp": 1798304400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 2021,
+          "name": "Stade Demba Diop",
+          "city": "Dakar"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 67,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 403,
+        "name": "Ligue 1",
+        "country": "Senegal",
+        "logo": "https://media.api-sports.io/football/leagues/403.png",
+        "flag": "https://media.api-sports.io/flags/sn.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5287,
+          "name": "Gorée",
+          "logo": "https://media.api-sports.io/football/teams/5287.png",
+          "winner": false
+        },
+        "away": {
+          "id": 5553,
+          "name": "Guédiawaye",
+          "logo": "https://media.api-sports.io/football/teams/5553.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "fixture": {
+        "id": 1557532,
+        "referee": "Darren England",
+        "timezone": "UTC",
+        "date": "2026-12-26T17:30:00+00:00",
+        "timestamp": 1798306200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 12051,
+          "name": "MKM Stadium",
+          "city": "Hull"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 39,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://media.api-sports.io/football/leagues/39.png",
+        "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+        "season": 2026,
+        "round": "Regular Season - 17",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 64,
+          "name": "Hull City",
+          "logo": "https://media.api-sports.io/football/teams/64.png",
+          "winner": false
+        },
+        "away": {
+          "id": 40,
+          "name": "Liverpool",
+          "logo": "https://media.api-sports.io/football/teams/40.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 38,
+            "extra": null
+          },
+          "team": {
+            "id": 64,
+            "name": "Hull City",
+            "logo": "https://media.api-sports.io/football/teams/64.png"
+          },
+          "player": {
+            "id": 284570,
+            "name": "Brooke Norton-Cuffy"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 45,
+            "extra": 1
+          },
+          "team": {
+            "id": 40,
+            "name": "Liverpool",
+            "logo": "https://media.api-sports.io/football/teams/40.png"
+          },
+          "player": {
+            "id": 6716,
+            "name": "Alexis Mac Allister"
+          },
+          "assist": {
+            "id": 1096,
+            "name": "Dominik Szoboszlai"
           },
           "type": "Goal",
           "detail": "Normal Goal",
