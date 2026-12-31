@@ -1,21 +1,25 @@
 {
-  "date": "2026-12-30T19:41:22.915Z",
-  "total": 10769,
+  "date": "2026-12-31T01:01:58.413Z",
+  "total": 10791,
   "fixes": [],
   "warnings": [
     {
       "type": "missing_en_title",
-      "count": 6971,
+      "count": 6983,
       "action": "needs_llm_backfill"
     },
     {
       "type": "missing_fr_title",
-      "count": 8442,
+      "count": 8464,
       "action": "needs_llm_backfill"
     },
     {
       "type": "duplicate_articles",
       "items": [
+        {
+          "slug": "ft-1nvjd4",
+          "duplicate_of": "ft-hm7ep3"
+        },
         {
           "slug": "ft-1yx2aq",
           "duplicate_of": "ft-picziy"
@@ -26,7 +30,7 @@
         },
         {
           "slug": "ft-5zgih6",
-          "duplicate_of": "ft-1nvjd4"
+          "duplicate_of": "ft-hm7ep3"
         },
         {
           "slug": "ft-xhtolh",
@@ -12075,9 +12079,9 @@
     "fixes_applied": 0,
     "warnings": 3,
     "missing_images": 0,
-    "missing_en_title": 6971,
-    "missing_fr_title": 8442,
+    "missing_en_title": 6983,
+    "missing_fr_title": 8464,
     "sport_mismatches_fixed": 0,
-    "duplicates": 3013
+    "duplicates": 3014
   }
 }
