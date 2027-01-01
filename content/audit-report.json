@@ -1,21 +1,29 @@
 {
-  "date": "2027-01-01T11:16:37.779Z",
-  "total": 10903,
+  "date": "2027-01-01T19:12:28.406Z",
+  "total": 10923,
   "fixes": [],
   "warnings": [
     {
       "type": "missing_en_title",
-      "count": 7047,
+      "count": 7059,
       "action": "needs_llm_backfill"
     },
     {
       "type": "missing_fr_title",
-      "count": 8576,
+      "count": 8596,
       "action": "needs_llm_backfill"
     },
     {
       "type": "duplicate_articles",
       "items": [
+        {
+          "slug": "ft-1l86vk",
+          "duplicate_of": "ft-3bd7yr"
+        },
+        {
+          "slug": "ft-12q2xn",
+          "duplicate_of": "ft-1jo3kc"
+        },
         {
           "slug": "bball-9j2nij",
           "duplicate_of": "bball-2dz8d4"
@@ -23,6 +31,10 @@
         {
           "slug": "ft-1nvjd4",
           "duplicate_of": "ft-hm7ep3"
+        },
+        {
+          "slug": "ft-7kxykq",
+          "duplicate_of": "ft-15idgw"
         },
         {
           "slug": "ft-1yx2aq",
@@ -222,7 +234,7 @@
         },
         {
           "slug": "ft-1mcvi1",
-          "duplicate_of": "ft-7kxykq"
+          "duplicate_of": "ft-15idgw"
         },
         {
           "slug": "ft-67sp52",
@@ -12087,9 +12099,9 @@
     "fixes_applied": 0,
     "warnings": 3,
     "missing_images": 0,
-    "missing_en_title": 7047,
-    "missing_fr_title": 8576,
+    "missing_en_title": 7059,
+    "missing_fr_title": 8596,
     "sport_mismatches_fixed": 0,
-    "duplicates": 3016
+    "duplicates": 3019
   }
 }
